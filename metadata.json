@@ -1,0 +1,6 @@
+{
+  "name": "Streamline — Influencer & Social Analytics Dashboard",
+  "description": "Real-time social media performance, influencer scoring, sentiment analysis, and fake audience detection dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
